@@ -1,0 +1,11 @@
+node_modules
+dist
+out
+.remotion
+src/data/scenes.local.backup.js
+src/data/*.personal.js
+src/data/*.local.js
+*.log
+debug-screenshot.png
+public/icons/*
+!public/icons/.gitkeep

@@ -1,0 +1,46 @@
+{
+  "name": "front-end-video-template",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "lint": "eslint .",
+    "remotion:studio": "remotion studio src/remotion/index.jsx",
+    "render:mov": "remotion render src/remotion/index.jsx PortfolioAlpha out/portfolio-alpha.mov --image-format=png --pixel-format=yuva444p10le --codec=prores --prores-profile=4444",
+    "render:webm": "remotion render src/remotion/index.jsx PortfolioAlpha out/portfolio-alpha.webm --image-format=png --pixel-format=yuva420p --codec=vp9",
+    "render:png": "remotion render src/remotion/index.jsx PortfolioAlpha out/png-sequence --image-format=png --sequence",
+    "render:bg": "remotion render src/remotion/index.jsx PortfolioBackground out/portfolio-bg.mp4 --codec=h264",
+    "render:layer:bg": "remotion render src/remotion/index.jsx Layer-Background out/layer-background.mp4 --codec=h264",
+    "render:layer:text": "remotion render src/remotion/index.jsx Layer-Text out/layer-text.mov --image-format=png --pixel-format=yuva444p10le --codec=prores --prores-profile=4444",
+    "render:layer:tools": "remotion render src/remotion/index.jsx Layer-CurrentTools out/layer-current-tools.mov --image-format=png --pixel-format=yuva444p10le --codec=prores --prores-profile=4444",
+    "render:layer:frame": "remotion render src/remotion/index.jsx Layer-Frame out/layer-frame.mov --image-format=png --pixel-format=yuva444p10le --codec=prores --prores-profile=4444",
+    "render:layer:media-frame": "remotion render src/remotion/index.jsx Layer-MediaFrame out/layer-media-frame.mov --image-format=png --pixel-format=yuva444p10le --codec=prores --prores-profile=4444",
+    "render:layer:meta": "remotion render src/remotion/index.jsx Layer-MetaCards out/layer-meta-cards.mov --image-format=png --pixel-format=yuva444p10le --codec=prores --prores-profile=4444",
+    "render:layer:timeline": "remotion render src/remotion/index.jsx Layer-Timeline out/layer-timeline.mov --image-format=png --pixel-format=yuva444p10le --codec=prores --prores-profile=4444",
+    "render:layer:video-link": "remotion render src/remotion/index.jsx Layer-VideoLink out/layer-video-link.mov --image-format=png --pixel-format=yuva444p10le --codec=prores --prores-profile=4444"
+  },
+  "dependencies": {
+    "@lobehub/icons": "^5.8.0",
+    "framer-motion": "^12.23.12",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.200",
+    "@remotion/tailwind": "^4.0.200",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.14",
+    "postcss": "^8.4.49",
+    "remotion": "^4.0.200",
+    "tailwindcss": "3.4.14",
+    "vite": "^4.5.5"
+  }
+}

@@ -1,0 +1,10 @@
+:root,
+html,
+body,
+#root {
+  background: transparent !important;
+}
+
+body {
+  margin: 0;
+}
